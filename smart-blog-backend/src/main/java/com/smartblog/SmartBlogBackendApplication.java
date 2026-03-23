@@ -1,0 +1,12 @@
+package com.smartblog;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SmartBlogBackendApplication {
+  public static void main(String[] args) {
+    SpringApplication.run(SmartBlogBackendApplication.class, args);
+  }
+}
+

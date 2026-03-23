@@ -1,0 +1,28 @@
+# Environment Variables (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite

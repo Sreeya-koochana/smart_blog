@@ -1,0 +1,41 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+.m2/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+*.pom
+pom.xml.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# Environment & Secrets (IMPORTANT: Never commit credentials)
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-dev.properties
+
+# Runtime
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
